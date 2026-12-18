@@ -1,0 +1,11 @@
+[tool.ruff]
+line-length = 79
+exclude = [
+    "*/migrations/*",
+    "venv",
+    ".venv",
+    "env",
+]
+
+[tool.ruff.format]
+quote-style = "single"
